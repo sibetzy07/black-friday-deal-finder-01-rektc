@@ -1,8 +1,8 @@
 # DealVerdict — Black Friday 2026 deals, checked deal by deal
 
 [![make.fun](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/c/black-friday-deal-finder-01)
-[![rank](https://make.fun/badge/black-friday-deal-finder-01/rektc/black-friday-deal-finder-01/rank.svg)](https://make.fun/c/black-friday-deal-finder-01)
-[![reward](https://make.fun/badge/black-friday-deal-finder-01/rektc/black-friday-deal-finder-01/reward.svg)](https://make.fun/c/black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/sibetzy07/black-friday-deal-finder-01-rektc/rank.svg)](https://make.fun/c/black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/sibetzy07/black-friday-deal-finder-01-rektc/reward.svg)](https://make.fun/c/black-friday-deal-finder-01)
 
 A static Black Friday deal finder: 16 real Black Friday 2026 deals, each
 checked on the store's own product page (Best Buy, Walmart, Target), with
